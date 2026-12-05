@@ -7,7 +7,6 @@ export PATH="$PATH:$HOME/.cargo/bin"
 export PATH="$PATH:$HOME/.deno/bin"
 export PATH="$PATH:$HOME/go/bin"
 export FORCE_COLOR=1
-export BIOME_CONFIG_PATH="$XDG_CONFIG_HOME/biome.json"
 
 # Sourcing this after in case there are
 # overrides to path or aliases.
