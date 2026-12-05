@@ -59,3 +59,6 @@
 # without using an ssh key.
 [includeIf "gitdir:~/projects/"]
   path = ~/.config/git/github-ssh.config
+
+[include]
+  path = ~/.config/git/config.private
