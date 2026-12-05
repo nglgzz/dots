@@ -28,12 +28,3 @@ function docker-volume() {
     "${2:-/bin/bash}"
 }
 
-function dbox() {
-  podman run --rm -it \
-    --volume "$(pwd):$(pwd):rw,Z" \
-    --workdir "$(pwd)" \
-    --net host \
-    --detach \
-    "${1:-devbox}" \
-    "${2:-/bin/zsh}"
-}

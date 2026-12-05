@@ -45,6 +45,8 @@ declare -A shell=(
 )
 
 function r() {
+  # shellcheck disable=SC2048
+  # shellcheck disable=SC2086
   rg --hidden --json -C 2 $* | delta
 }
 

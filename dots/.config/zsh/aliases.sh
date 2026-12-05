@@ -42,8 +42,7 @@ for file in $ZDOTDIR/aliases/*; do
 done
 
 # "deno" and "npm" aliases are mutually exclusive
-set_aliases "deno"
-# set_aliases "npm"
+set_aliases "npm"
 set_aliases "git"
 set_aliases "docker"
 set_aliases "systemctl"
